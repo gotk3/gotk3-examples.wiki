@@ -4,7 +4,7 @@ it also accepts another argument for signals that can bind signals names from gl
 
 you can extend  the concept to have the struct has a `signals` function that returns the signals instead  of passing it explicitly to the function.
 
-```
+```go
 import (
 	"fmt"
 	"reflect"
